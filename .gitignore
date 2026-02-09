@@ -20,10 +20,9 @@ conda-env/
 
 # Data files
 data/raw/
+data/*.csv
 data/processed/*.csv
-data/processed/*.parquet
-data/processed/*.xlsx
-!data/processed/*_sample.*
+!data/processed/*_sample.*csv
 
 # Model artifacts
 models/*.pkl
