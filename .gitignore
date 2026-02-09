@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.conda/
+conda-env/
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Data files
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.xlsx
+!data/processed/*_sample.*
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+models/*.bin
+
+# Logs & temp files
+*.log
+logs/
+tmp/
+temp/
+
+# Environment variables / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Streamlit
+.streamlit/secrets.toml
+
+# AWS
+.aws/
+
+# Build / cache
+build/
+dist/
+.cache/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
